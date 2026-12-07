@@ -1,0 +1,575 @@
+Publisher,count,Brand_Type
+Electronic Arts,1409,Major
+Activision,975,Major
+Namco Bandai Games,932,Major
+Ubisoft,921,Major
+Konami Digital Entertainment,832,Major
+THQ,715,Major
+Sony Computer Entertainment,710,Major
+Nintendo,703,Major
+Sega,639,Major
+Take-Two Interactive,413,Major
+Capcom,381,Major
+Atari,363,Major
+Tecmo Koei,338,Major
+Square Enix,233,Major
+Warner Bros. Interactive Entertainment,232,Major
+Disney Interactive Studios,218,Major
+Unknown,203,Major
+Midway Games,198,Major
+Eidos Interactive,198,Major
+505 Games,192,Major
+Microsoft Game Studios,189,Major
+D3Publisher,184,Major
+Acclaim Entertainment,184,Major
+Vivendi Games,164,Major
+Codemasters,152,Major
+Idea Factory,129,Major
+Deep Silver,122,Major
+Nippon Ichi Software,105,Major
+Zoo Digital Publishing,104,Major
+Majesco Entertainment,92,Major
+LucasArts,90,Major
+Rising Star Games,86,Major
+Hudson Soft,81,Major
+Banpresto,73,Major
+Bethesda Softworks,71,Major
+Crave Entertainment,71,Major
+Atlus,67,Major
+Infogrames,62,Major
+Virgin Interactive,62,Major
+5pb,61,Major
+Ignition Entertainment,61,Major
+Focus Home Interactive,58,Major
+Marvelous Interactive,56,Major
+Empire Interactive,52,Major
+SquareSoft,52,Major
+Kadokawa Shoten,50,Major
+GT Interactive,45,Major
+Destineer,45,Major
+DTP Entertainment,45,Major
+Alchemist,43,Major
+MTV Games,41,Major
+Global Star,39,Minor
+PQube,39,Minor
+Takara Tomy,37,Minor
+Spike,37,Minor
+SouthPeak Games,37,Minor
+3DO,36,Minor
+TDK Mediactive,36,Minor
+Nordic Games,35,Minor
+BAM! Entertainment,35,Minor
+Black Bean Games,34,Minor
+Zoo Games,33,Minor
+Game Factory,32,Minor
+Mindscape,32,Minor
+Psygnosis,32,Minor
+Interplay,30,Minor
+Enix Corporation,30,Minor
+Activision Value,29,Minor
+Kalypso Media,29,Minor
+Level 5,27,Minor
+Prototype,27,Minor
+FuRyu,27,Minor
+Avanquest,26,Minor
+Little Orbit,26,Minor
+Arc System Works,26,Minor
+Telltale Games,25,Minor
+Midas Interactive Entertainment,24,Minor
+Aqua Plus,23,Minor
+Paradox Interactive,23,Minor
+Universal Interactive,23,Minor
+Jaleco,23,Minor
+SNK,22,Minor
+JoWood Productions,22,Minor
+Broccoli,22,Minor
+Oxygen Interactive,22,Minor
+Kemco,21,Minor
+ASCII Entertainment,20,Minor
+Compile Heart,20,Minor
+City Interactive,19,Minor
+Taito,19,Minor
+Titus,19,Minor
+Success,19,Minor
+Storm City Games,19,Minor
+SNK Playmore,18,Minor
+ChunSoft,18,Minor
+Tomy Corporation,18,Minor
+Zushi Games,18,Minor
+Natsume,17,Minor
+DreamCatcher Interactive,17,Minor
+Koch Media,17,Minor
+Rocket Company,17,Minor
+SCi,17,Minor
+O-Games,17,Minor
+Takara,16,Minor
+Falcom Corporation,16,Minor
+Milestone S.r.l.,16,Minor
+UFO Interactive,16,Minor
+GSP,16,Minor
+Hasbro Interactive,16,Minor
+Imagineer,16,Minor
+Mastiff,16,Minor
+Kadokawa Games,15,Minor
+From Software,15,Minor
+PopCap Games,15,Minor
+Enterbrain,15,Minor
+Ghostlight,15,Minor
+Ubisoft Annecy,14,Minor
+Quinrose,14,Minor
+Play It,14,Minor
+989 Studios,14,Minor
+Playlogic Game Factory,14,Minor
+Conspiracy Entertainment,14,Minor
+CyberFront,14,Minor
+Ocean,14,Minor
+System 3 Arcade Software,14,Minor
+Rondomedia,14,Minor
+Nobilis,13,Minor
+Gust,13,Minor
+Mastertronic,13,Minor
+Human Entertainment,13,Minor
+Acquire,13,Minor
+GungHo,13,Minor
+Bigben Interactive,13,Minor
+Irem Software Engineering,12,Minor
+XS Games,12,Minor
+Mattel Interactive,12,Minor
+"Destination Software, Inc",12,Minor
+Metro 3D,12,Minor
+Marvelous Entertainment,12,Minor
+Sammy Corporation,11,Minor
+Hudson Entertainment,11,Minor
+Yeti,11,Minor
+Cave,10,Minor
+Xplosiv,10,Minor
+Sunsoft,10,Minor
+Brash Entertainment,10,Minor
+Ackkstudios,10,Minor
+Scholastic Inc.,10,Minor
+Starfish,10,Minor
+Popcorn Arcade,10,Minor
+Microids,10,Minor
+Foreign Media Games,9,Minor
+Gathering of Developers,9,Minor
+NewKidCo,9,Minor
+Victor Interactive,9,Minor
+Gremlin Interactive Ltd,9,Minor
+ArtDink,9,Minor
+ASCII Media Works,9,Minor
+Avanquest Software,9,Minor
+Sting,9,Minor
+GameMill Entertainment,8,Minor
+Fox Interactive,8,Minor
+NEC Interchannel,8,Minor
+JVC,8,Minor
+Valcon Games,8,Minor
+Evolved Games,8,Minor
+Asgard,8,Minor
+Genki,8,Minor
+Tru Blu Entertainment,8,Minor
+Telegames,8,Minor
+Agetec,8,Minor
+MTO,8,Minor
+RTL,8,Minor
+Aspyr,8,Minor
+Aksys Games,8,Minor
+Rage Software,7,Minor
+Reef Entertainment,7,Minor
+Nippon Columbia,7,Minor
+Neko Entertainment,7,Minor
+Nihon Falcom Corporation,7,Minor
+Gotham Games,7,Minor
+Parker Bros.,7,Minor
+Big Ben Interactive,7,Minor
+Hackberry,7,Minor
+LEGO Media,7,Minor
+Epoch,7,Minor
+BMG Interactive Entertainment,7,Minor
+Blast! Entertainment Ltd,6,Minor
+Astragon,6,Minor
+Idea Factory International,6,Minor
+Square,6,Minor
+DSI Games,6,Minor
+Microprose,6,Minor
+NCSoft,6,Minor
+Avalon Interactive,6,Minor
+Asylum Entertainment,6,Minor
+Seta Corporation,6,Minor
+Kaga Create,6,Minor
+Paon,6,Minor
+CDV Software Entertainment,6,Minor
+Funbox Media,6,Minor
+Screenlife,6,Minor
+Russel,6,Minor
+Benesse,6,Minor
+Alternative Software,6,Minor
+Comfort,6,Minor
+Mumbo Jumbo,6,Minor
+Compile,6,Minor
+Graffiti,6,Minor
+Swing! Entertainment,6,Minor
+dramatic create,5,Minor
+Tommo,5,Minor
+20th Century Fox Video Games,5,Minor
+Coleco,5,Minor
+bitComposer Games,5,Minor
+TDK Core,5,Minor
+Nordcurrent,5,Minor
+The Adventure Company,5,Minor
+Shogakukan,5,Minor
+AQ Interactive,5,Minor
+Hip Interactive,5,Minor
+IE Institute,5,Minor
+Media Works,5,Minor
+Time Warner Interactive,5,Minor
+Wanadoo,5,Minor
+Mojang,5,Minor
+Happinet,5,Minor
+Mentor Interactive,5,Minor
+Home Entertainment Suppliers,5,Minor
+Crystal Dynamics,5,Minor
+ESP,5,Minor
+Pinnacle,5,Minor
+Gamecock,4,Minor
+System Soft,4,Minor
+KID,4,Minor
+TGL,4,Minor
+RedOctane,4,Minor
+Encore,4,Minor
+Sunrise Interactive,4,Minor
+Global A Entertainment,4,Minor
+Xseed Games,4,Minor
+Mercury Games,4,Minor
+Trion Worlds,4,Minor
+Laguna,4,Minor
+Phenomedia,4,Minor
+Touchstone,4,Minor
+Funsta,4,Minor
+U.S. Gold,4,Minor
+Slitherine Software,4,Minor
+Pioneer LDC,4,Minor
+Daito,4,Minor
+Knowledge Adventure,4,Minor
+Excalibur Publishing,4,Minor
+TopWare Interactive,4,Minor
+LSP Games,4,Minor
+Interchannel,4,Minor
+PlayV,4,Minor
+Imagic,4,Minor
+ValuSoft,4,Minor
+Video System,4,Minor
+Culture Brain,4,Minor
+7G//AMES,4,Minor
+Focus Multimedia,3,Minor
+GN Software,3,Minor
+Yuke's,3,Minor
+Mad Catz,3,Minor
+Agatsuma Entertainment,3,Minor
+NCS,3,Minor
+Essential Games,3,Minor
+System 3,3,Minor
+Minato Station,3,Minor
+Licensed 4U,3,Minor
+P2 Games,3,Minor
+DHM Interactive,3,Minor
+Data Design Interactive,3,Minor
+Telstar,3,Minor
+Princess Soft,3,Minor
+Daedalic,3,Minor
+Valve Software,3,Minor
+Maxis,3,Minor
+Angel Studios,3,Minor
+Indie Games,3,Minor
+Hect,3,Minor
+NEC,3,Minor
+Vir2L Studios,3,Minor
+Jack of All Games,3,Minor
+Mud Duck Productions,3,Minor
+Accolade,3,Minor
+Xicat Interactive,3,Minor
+Ascaron Entertainment GmbH,3,Minor
+Aruze Corp,3,Minor
+Slightly Mad Studios,3,Minor
+ASC Games,3,Minor
+Asmik Ace Entertainment,3,Minor
+Tivola,3,Minor
+Myelin Media,3,Minor
+Tigervision,3,Minor
+Daedalic Entertainment,3,Minor
+Jester Interactive,3,Minor
+10TACLE Studios,3,Minor
+Insomniac Games,3,Minor
+NovaLogic,3,Minor
+O3 Entertainment,3,Minor
+Red Storm Entertainment,3,Minor
+Tradewest,3,Minor
+Creative Core,3,Minor
+Micro Cabin,3,Minor
+Arika,3,Minor
+1C Company,3,Minor
+MC2 Entertainment,3,Minor
+Yacht Club Games,3,Minor
+Iceberg Interactive,3,Minor
+Experience Inc.,3,Minor
+Media Rings,3,Minor
+Jorudan,3,Minor
+Easy Interactive,2,Minor
+Lexicon Entertainment,2,Minor
+Mamba Games,2,Minor
+Dusenberry Martin Racing,2,Minor
+Office Create,2,Minor
+Vatical Entertainment,2,Minor
+Arena Entertainment,2,Minor
+Red Orb,2,Minor
+Big Fish Games,2,Minor
+imageepoch Inc.,2,Minor
+Funcom,2,Minor
+Sweets,2,Minor
+G.Rev,2,Minor
+Hamster Corporation,2,Minor
+Magix,2,Minor
+BPS,2,Minor
+Vic Tokai,2,Minor
+Media Factory,2,Minor
+Syscom,2,Minor
+Game Life,2,Minor
+Liquid Games,2,Minor
+Yamasa Entertainment,2,Minor
+Dorart,2,Minor
+Aerosoft,2,Minor
+Views,2,Minor
+NetRevo,2,Minor
+Blue Byte,2,Minor
+Core Design Ltd.,2,Minor
+Performance Designed Products,2,Minor
+Nippon Telenet,2,Minor
+Rebellion Developments,2,Minor
+Devolver Digital,2,Minor
+Data East,2,Minor
+Gainax Network Systems,2,Minor
+Harmonix Music Systems,2,Minor
+Coconuts Japan,2,Minor
+Misawa,2,Minor
+Moss,2,Minor
+Data Age,2,Minor
+Electronic Arts Victor,2,Minor
+Milestone S.r.l,2,Minor
+Elf,2,Minor
+Zenrin,2,Minor
+Sonnet,2,Minor
+Cloud Imperium Games Corporation,2,Minor
+Virtual Play Games,2,Minor
+Alawar Entertainment,2,Minor
+Flashpoint Games,2,Minor
+HMH Interactive,2,Minor
+CTO SpA,2,Minor
+responDESIGN,2,Minor
+Gamebridge,2,Minor
+Pack-In-Video,2,Minor
+Groove Games,2,Minor
+Rebellion,2,Minor
+Crimson Cow,2,Minor
+Revolution Software,2,Minor
+Asmik Corp,2,Minor
+Athena,2,Minor
+Edia,2,Minor
+Flight-Plan,2,Minor
+Nitroplus,2,Minor
+Alvion,2,Minor
+HuneX,2,Minor
+Datam Polystar,2,Minor
+Gakken,2,Minor
+Mycom,1,Minor
+Giga,1,Minor
+Warashi,1,Minor
+Sold Out,1,Minor
+Lighthouse Interactive,1,Minor
+Masque Publishing,1,Minor
+RED Entertainment,1,Minor
+Michaelsoft,1,Minor
+Media Entertainment,1,Minor
+New World Computing,1,Minor
+Genterprise,1,Minor
+"Interworks Unlimited, Inc.",1,Minor
+Boost On,1,Minor
+Stainless Games,1,Minor
+EON Digital Entertainment,1,Minor
+On Demand,1,Minor
+Technos Japan Corporation,1,Minor
+Mirai Shounen,1,Minor
+Saurus,1,Minor
+Revolution (Japan),1,Minor
+Giza10,1,Minor
+Visco,1,Minor
+Epic Games,1,Minor
+Naxat Soft,1,Minor
+Ascaron Entertainment,1,Minor
+Piacci,1,Minor
+Paradox Development,1,Minor
+Origin Systems,1,Minor
+Seventh Chord,1,Minor
+Mitsui,1,Minor
+Milestone,1,Minor
+Abylight,1,Minor
+Glams,1,Minor
+Locus,1,Minor
+Warp,1,Minor
+Quest,1,Minor
+Illusion Softworks,1,Minor
+Universal Gamex,1,Minor
+Wizard Video Games,1,Minor
+Elite,1,Minor
+Evolution Games,1,Minor
+Aria,1,Minor
+Altron,1,Minor
+Mystique,1,Minor
+Square EA,1,Minor
+Men-A-Vision,1,Minor
+iWin,1,Minor
+Fortyfive,1,Minor
+Imax,1,Minor
+Enjoy Gaming ltd.,1,Minor
+Interplay Productions,1,Minor
+inXile Entertainment,1,Minor
+Image Epoch,1,Minor
+Phantom EFX,1,Minor
+CPG Products,1,Minor
+Answer Software,1,Minor
+Culture Publishers,1,Minor
+Griffin International,1,Minor
+Hearty Robin,1,Minor
+Nippon Amuse,1,Minor
+Ecole,1,Minor
+Yumedia,1,Minor
+TalonSoft,1,Minor
+Quelle,1,Minor
+"mixi, Inc",1,Minor
+Black Label Games,1,Minor
+HAL Laboratory,1,Minor
+Simon & Schuster Interactive,1,Minor
+PopTop Software,1,Minor
+TOHO,1,Minor
+Activision Blizzard,1,Minor
+Pack In Soft,1,Minor
+Ultravision,1,Minor
+Tetris Online,1,Minor
+PM Studios,1,Minor
+GameTek,1,Minor
+Type-Moon,1,Minor
+Grand Prix Games,1,Minor
+DigiCube,1,Minor
+WayForward Technologies,1,Minor
+Ertain,1,Minor
+Marvel Entertainment,1,Minor
+Phantagram,1,Minor
+The Learning Company,1,Minor
+TechnoSoft,1,Minor
+Vap,1,Minor
+Team17 Software,1,Minor
+Pow,1,Minor
+Navarre Corp,1,Minor
+MediaQuest,1,Minor
+Max Five,1,Minor
+Monte Christo Multimedia,1,Minor
+Pony Canyon,1,Minor
+Riverhillsoft,1,Minor
+Summitsoft,1,Minor
+Valve,1,Minor
+Hello Games,1,Minor
+Westwood Studios,1,Minor
+Playmore,1,Minor
+MLB.com,1,Minor
+Kool Kizz,1,Minor
+SPS,1,Minor
+Bohemia Interactive,1,Minor
+T&E Soft,1,Minor
+TYO,1,Minor
+Magical Company,1,Minor
+989 Sports,1,Minor
+NDA Productions,1,Minor
+Gameloft,1,Minor
+49Games,1,Minor
+Legacy Interactive,1,Minor
+Societa,1,Minor
+Ivolgamus,1,Minor
+2D Boy,1,Minor
+Kando Games,1,Minor
+Just Flight,1,Minor
+Tripwire Interactive,1,Minor
+SCS Software,1,Minor
+Havas Interactive,1,Minor
+New,1,Minor
+ITT Family Games,1,Minor
+Starpath Corp.,1,Minor
+DreamWorks Interactive,1,Minor
+FunSoft,1,Minor
+Fields,1,Minor
+Maximum Family Games,1,Minor
+Berkeley,1,Minor
+Fuji,1,Minor
+UEP Systems,1,Minor
+Her Interactive,1,Minor
+EA Games,1,Minor
+Game Arts,1,Minor
+CokeM Interactive,1,Minor
+CBS Electronics,1,Minor
+Wargaming.net,1,Minor
+Playmates,1,Minor
+General Entertainment,1,Minor
+Imadio,1,Minor
+Kamui,1,Minor
+ASK,1,Minor
+Headup Games,1,Minor
+KSS,1,Minor
+Cygames,1,Minor
+Sunflowers,1,Minor
+Extreme Entertainment Group,1,Minor
+Intergrow,1,Minor
+Palcom,1,Minor
+Kokopeli Digital Studios,1,Minor
+Number None,1,Minor
+Nexon,1,Minor
+id Software,1,Minor
+BushiRoad,1,Minor
+Adeline Software,1,Minor
+Panther Software,1,Minor
+Nichibutsu,1,Minor
+Pacific Century Cyber Works,1,Minor
+Axela,1,Minor
+Aques,1,Minor
+White Park Bay Software,1,Minor
+Tryfirst,1,Minor
+Strategy First,1,Minor
+FuRyu Corporation,1,Minor
+Paon Corporation,1,Minor
+Kids Station,1,Minor
+GOA,1,Minor
+Graphsim Entertainment,1,Minor
+King Records,1,Minor
+Introversion Software,1,Minor
+Merscom LLC,1,Minor
+Xing Entertainment,1,Minor
+Detn8 Games,1,Minor
+American Softworks,1,Minor
+Bomb,1,Minor
+CCP,1,Minor
+Sears,1,Minor
+SSI,1,Minor
+Gaga,1,Minor
+Plenty,1,Minor
+fonfun,1,Minor
+Codemasters Online,1,Minor
+Quintet,1,Minor
+Phoenix Games,1,Minor
+Marvelous Games,1,Minor
+Imageworks,1,Minor
+Karin Entertainment,1,Minor
+Otomate,1,Minor
+Ongakukan,1,Minor
+Commseed,1,Minor
+Inti Creates,1,Minor
+Takuyo,1,Minor
+Interchannel-Holon,1,Minor
+Rain Games,1,Minor
+UIG Entertainment,1,Minor
